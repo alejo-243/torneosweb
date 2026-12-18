@@ -90,5 +90,4 @@ if ($http_code >= 200 && $http_code < 300 && !empty($data['init_point'])) {
     header("Location: " . $data['init_point']);
     exit();
 }
-
 die("Error al generar el pago con Mercado Pago: " . htmlspecialchars($respuesta, ENT_QUOTES, 'UTF-8'));

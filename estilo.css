@@ -1,0 +1,148 @@
+/* ==========================================
+   ESTÉTICA GAMER / FUTURISTA (CÓDIGO DESDE CERO)
+   ========================================== */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap');
+
+body {
+    font-family: 'Rajdhani', sans-serif;
+    background-color: #0b0f19;
+    background-image:
+        radial-gradient(circle at 50% 50%, rgba(13, 27, 42, 0.4) 0%, rgba(5, 7, 11, 0.9) 100%),
+        linear-gradient(rgba(0, 255, 204, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 255, 204, 0.03) 1px, transparent 1px);
+    background-size: 100% 100%, 30px 30px, 30px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #e0e6ed;
+}
+
+.login-container {
+    background: rgba(15, 23, 42, 0.85);
+    border: 2px solid #1e293b;
+    border-top: 2px solid #00ffcc;
+    border-radius: 12px;
+    padding: 40px;
+    width: 380px;
+    box-shadow: 0 0 25px rgba(0, 255, 204, 0.15), inset 0 0 15px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+    position: relative;
+    box-sizing: border-box;
+}
+
+.login-container::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #00ffcc, #7928ca, transparent);
+    z-index: -1;
+    border-radius: 13px;
+    opacity: 0.3;
+}
+
+h2 {
+    font-family: 'Orbitron', sans-serif;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+    margin-bottom: 25px;
+    text-align: center;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+/* ESTILOS UNIFICADOS PARA TODOS LOS INPUTS (Nombre, Correo y Contraseña) */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(5, 7, 11, 0.6);
+    border: 1px solid #334155;
+    border-radius: 6px;
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+    outline: none;
+    border-color: #00ffcc;
+    box-shadow: 0 0 10px rgba(0, 255, 204, 0.4);
+}
+
+/* Botón principal de Registrarse */
+button[type="submit"] {
+    width: 100%;
+    background: linear-gradient(135deg, #00ffcc 0%, #0088ff 100%);
+    color: #0b0f19;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 255, 204, 0.3);
+    margin-top: 10px;
+    box-sizing: border-box;
+}
+
+button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 255, 204, 0.6);
+    background: linear-gradient(135deg, #1affd4, #1a94ff);
+}
+
+/* Botón secundario (Iniciar sesión / Sign Up) - 10px más pequeño y color cálido */
+.btn-signup {
+    width: 100%;
+    background: linear-gradient(135deg, #ff9900 0%, #ff0055 100%);
+    color: #0b0f19;
+    border: none;
+    padding: 9px;
+    border-radius: 6px;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 900;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 0, 85, 0.3);
+    margin-top: 12px;
+    box-sizing: border-box;
+}
+
+.btn-signup:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(255, 0, 85, 0.6);
+    background: linear-gradient(135deg, #ffad33, #ff1a66);
+}
+
+/* Caja de errores opcional */
+.error-box {
+    background: rgba(255, 0, 85, 0.15);
+    border-left: 4px solid #ff0055;
+    color: #ff85a2;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    border-radius: 4px;
+}

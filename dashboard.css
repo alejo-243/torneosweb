@@ -1,0 +1,476 @@
+/* ==========================================
+   TORNEOHUB - ESTÉTICA GAMER / FUTURISTA
+   ========================================== */
+
+   @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@500;700&display=swap');
+
+   /* ESTILOS GENERALES */
+   
+   * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+   }
+   
+   html {
+       scroll-behavior: smooth;
+   }
+   
+   body {
+       font-family: 'Rajdhani', sans-serif;
+       background-color: #0b0f19;
+   
+       background-image:
+           radial-gradient(
+               circle at 50% 50%,
+               rgba(13, 27, 42, 0.4) 0%,
+               rgba(5, 7, 11, 0.9) 100%
+           ),
+           linear-gradient(
+               rgba(0, 255, 204, 0.03) 1px,
+               transparent 1px
+           ),
+           linear-gradient(
+               90deg,
+               rgba(0, 255, 204, 0.03) 1px,
+               transparent 1px
+           );
+   
+       background-size:
+           100% 100%,
+           30px 30px,
+           30px 30px;
+   
+       color: #e0e6ed;
+       min-height: 100vh;
+   
+       display: flex;
+       flex-direction: column;
+   }
+   
+   
+   /* ==========================================
+      BARRA DE NAVEGACIÓN
+      ========================================== */
+   
+   .navbar {
+       background: rgba(15, 23, 42, 0.95);
+   
+       border-bottom: 2px solid #00ffcc;
+   
+       padding: 20px 5%;
+   
+       display: flex;
+       justify-content: space-between;
+       align-items: center;
+       gap: 20px;
+   
+       box-shadow:
+           0 0 20px rgba(0, 255, 204, 0.15);
+   }
+   
+   
+   /* LOGO */
+   
+   .logo {
+       font-family: 'Orbitron', sans-serif;
+       font-size: 23px;
+       font-weight: 900;
+       color: white;
+       letter-spacing: 2px;
+       white-space: nowrap;
+   }
+   
+   .logo span {
+       color: #00ffcc;
+       text-shadow:
+           0 0 12px rgba(0, 255, 204, 0.7);
+   }
+   
+   
+   /* MENÚ */
+   
+   .menu {
+       display: flex;
+       align-items: center;
+       flex-wrap: wrap;
+       gap: 25px;
+   }
+   
+   .menu a {
+       font-family: 'Rajdhani', sans-serif;
+       font-size: 16px;
+       font-weight: 700;
+   
+       color: #e0e6ed;
+       text-decoration: none;
+   
+       letter-spacing: 1px;
+       transition: 0.3s;
+   }
+   
+   .menu a:hover,
+   .menu .activo {
+       color: #00ffcc;
+   
+       text-shadow:
+           0 0 10px rgba(0, 255, 204, 0.6);
+   }
+   
+   
+   /* USUARIO */
+   
+   .usuario {
+       display: flex;
+       align-items: center;
+       gap: 15px;
+   }
+   
+   .nombre-usuario {
+       color: #00ffcc;
+       font-size: 17px;
+       font-weight: 700;
+   }
+   
+   
+   /* BOTÓN SALIR */
+   
+   .btn-salir {
+       background: linear-gradient(
+           135deg,
+           #ff9900,
+           #ff0055
+       );
+   
+       color: #0b0f19;
+       padding: 9px 15px;
+   
+       border-radius: 6px;
+       text-decoration: none;
+   
+       font-family: 'Orbitron', sans-serif;
+       font-size: 11px;
+       font-weight: 900;
+   
+       transition: 0.3s;
+   }
+   
+   .btn-salir:hover {
+       transform: translateY(-2px);
+   
+       box-shadow:
+           0 0 15px rgba(255, 0, 85, 0.6);
+   }
+   
+   
+   /* ==========================================
+      CONTENIDO PRINCIPAL
+      ========================================== */
+   
+   main {
+       flex: 1;
+       width: 100%;
+   }
+   
+   
+   /* BIENVENIDA */
+   
+   .bienvenida {
+       text-align: center;
+       padding: 85px 20px 50px;
+   }
+   
+   .etiqueta {
+       display: inline-block;
+   
+       color: #00ffcc;
+   
+       border: 1px solid #00ffcc;
+       border-radius: 5px;
+   
+       padding: 8px 16px;
+   
+       font-size: 13px;
+       font-weight: 700;
+       letter-spacing: 3px;
+   
+       margin-bottom: 25px;
+   
+       background: rgba(0, 255, 204, 0.05);
+   
+       box-shadow:
+           0 0 15px rgba(0, 255, 204, 0.1);
+   }
+   
+   .bienvenida h1 {
+       font-family: 'Orbitron', sans-serif;
+       font-size: clamp(28px, 5vw, 45px);
+       font-weight: 900;
+   
+       color: white;
+       letter-spacing: 2px;
+   
+       margin-bottom: 20px;
+   
+       text-shadow:
+           0 0 15px rgba(0, 255, 204, 0.2);
+   }
+   
+   .bienvenida h1 span {
+       color: #00ffcc;
+   
+       text-shadow:
+           0 0 20px rgba(0, 255, 204, 0.5);
+   }
+   
+   .saludo {
+       font-size: 23px;
+       color: #00ffcc;
+       font-weight: 700;
+   
+       margin-bottom: 15px;
+   }
+   
+   .descripcion {
+       color: #94a3b8;
+   
+       font-size: 20px;
+       line-height: 1.6;
+   
+       max-width: 650px;
+       margin: auto;
+   }
+   
+   
+   /* ==========================================
+      TARJETAS DEL MENÚ PRINCIPAL
+      ========================================== */
+   
+   .opciones {
+       display: flex;
+       justify-content: center;
+       flex-wrap: wrap;
+   
+       gap: 30px;
+   
+       padding: 30px 20px 90px;
+   
+       max-width: 1250px;
+       margin: auto;
+   }
+   
+   
+   /* TARJETA */
+   
+   .tarjeta {
+       background: rgba(15, 23, 42, 0.85);
+   
+       border: 2px solid #1e293b;
+       border-top: 2px solid #00ffcc;
+   
+       border-radius: 12px;
+   
+       padding: 35px 25px;
+   
+       width: 340px;
+   
+       text-align: center;
+   
+       box-shadow:
+           0 0 25px rgba(0, 255, 204, 0.10),
+           inset 0 0 15px rgba(0, 0, 0, 0.5);
+   
+       backdrop-filter: blur(10px);
+   
+       transition: all 0.3s ease;
+   
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+   }
+   
+   
+   /* EFECTO HOVER */
+   
+   .tarjeta:hover {
+       transform: translateY(-8px);
+   
+       border-color: #00ffcc;
+   
+       box-shadow:
+           0 0 30px rgba(0, 255, 204, 0.25),
+           inset 0 0 15px rgba(0, 0, 0, 0.5);
+   }
+   
+   
+   /* ICONOS */
+   
+   .icono {
+       font-size: 45px;
+       margin-bottom: 25px;
+   }
+   
+   
+   /* TÍTULOS */
+   
+   .tarjeta h2 {
+       font-family: 'Orbitron', sans-serif;
+   
+       font-size: 17px;
+       font-weight: 700;
+   
+       color: white;
+   
+       letter-spacing: 1px;
+   
+       margin-bottom: 20px;
+   
+       text-shadow:
+           0 0 10px rgba(0, 255, 204, 0.4);
+   }
+   
+   
+   /* DESCRIPCIONES */
+   
+   .tarjeta p {
+       font-size: 18px;
+   
+       color: #94a3b8;
+   
+       line-height: 1.5;
+   
+       margin-bottom: 30px;
+   
+       flex-grow: 1;
+   }
+   
+   
+   /* ==========================================
+      BOTONES PRINCIPALES
+      ========================================== */
+   
+   .btn-principal {
+       display: inline-block;
+   
+       width: 100%;
+   
+       background: linear-gradient(
+           135deg,
+           #00ffcc 0%,
+           #0088ff 100%
+       );
+   
+       color: #0b0f19;
+   
+       border: none;
+       border-radius: 6px;
+   
+       padding: 14px 18px;
+   
+       font-family: 'Orbitron', sans-serif;
+       font-weight: 900;
+       font-size: 12px;
+   
+       text-transform: uppercase;
+       letter-spacing: 1px;
+   
+       text-decoration: none;
+       text-align: center;
+   
+       cursor: pointer;
+   
+       transition: all 0.3s ease;
+   
+       box-shadow:
+           0 4px 15px rgba(0, 255, 204, 0.3);
+   }
+   
+   .btn-principal:hover {
+       transform: translateY(-2px);
+   
+       background: linear-gradient(
+           135deg,
+           #1affd4,
+           #1a94ff
+       );
+   
+       box-shadow:
+           0 6px 20px rgba(0, 255, 204, 0.6);
+   }
+   
+   
+   /* ==========================================
+      FOOTER
+      ========================================== */
+   
+   footer {
+       background: rgba(15, 23, 42, 0.95);
+   
+       border-top: 1px solid #1e293b;
+   
+       padding: 25px 15px;
+   
+       text-align: center;
+   
+       color: #64748b;
+   
+       font-size: 14px;
+       letter-spacing: 1px;
+   }
+   
+   
+   /* ==========================================
+      RESPONSIVE - CELULARES
+      ========================================== */
+   
+   @media (max-width: 900px) {
+   
+       .navbar {
+           flex-direction: column;
+           padding: 25px 15px;
+       }
+   
+       .menu {
+           justify-content: center;
+           gap: 15px;
+       }
+   
+       .usuario {
+           justify-content: center;
+       }
+   
+       .bienvenida {
+           padding-top: 55px;
+       }
+   
+       .opciones {
+           gap: 20px;
+       }
+   
+   }
+   
+   @media (max-width: 480px) {
+   
+       .logo {
+           font-size: 20px;
+       }
+   
+       .menu a {
+           font-size: 13px;
+       }
+   
+       .bienvenida h1 {
+           font-size: 27px;
+           line-height: 1.5;
+       }
+   
+       .descripcion {
+           font-size: 17px;
+       }
+   
+       .tarjeta {
+           width: 100%;
+           max-width: 340px;
+       }
+   
+   }
